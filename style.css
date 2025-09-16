@@ -1,0 +1,53 @@
+/*
+    Namn: Sixten Tamleht 
+    Klass: Te24C
+*/
+
+body
+{
+    background-image: url("./img/bkrmorrish.jpg");
+    display: flex;
+    flex-direction: column;
+}
+
+h1
+{
+    color: #148867;
+    background-color: #eb88ab;
+    text-align: right;
+}
+
+h1#ABOUTPG
+{
+    color: blue;
+}
+
+ul
+{
+    color: green;
+}
+
+a
+{
+    color: red;
+}
+a:hover
+{
+    color: green;
+}
+
+a:active
+{
+    color: black;
+}
+
+img
+{
+    width: 69px;
+    height: 69px;
+}
+
+a#goon
+{
+    font-size: x-large;
+}
